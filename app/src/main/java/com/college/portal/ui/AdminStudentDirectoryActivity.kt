@@ -1,0 +1,3 @@
+package com.college.portal.ui
+import android.os.Bundle
+class AdminStudentDirectoryActivity:PortalActivity(){override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState);val b=page("Student Directory");listOf("2nd Year","1st Year","Science","Humanities","Business Studies").forEach{b.addView(Ui.button(this,it){})};b.addView(Ui.field(this,"Search by Name, ID or Roll"));listOf("Student Name • ID: 101 • Science","Student Name • ID: 102 • Humanities","Student Name • ID: 103 • Business Studies").forEach{b.addView(Ui.card(this).apply{addView(Ui.text(this@AdminStudentDirectoryActivity,it,16f,true))})}}}

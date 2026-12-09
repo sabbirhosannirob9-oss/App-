@@ -1,0 +1,4 @@
+package com.college.portal.ui
+import android.os.Bundle
+import android.widget.*
+class BatchDangerZoneActivity:PortalActivity(){override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState);val b=page("Batch Data Management");b.addView(Ui.card(this).apply{addView(Ui.text(this@BatchDangerZoneActivity,"DANGER ZONE / স্থায়ীভাবে মুছে ফেলা",18f,true));addView(Ui.text(this@BatchDangerZoneActivity,"Permanently deleting a completed batch cannot be undone."))});val check=CheckBox(this).apply{text="I understand this action is permanent"};b.addView(check);val password=Ui.field(this,"Admin Security Password").apply{inputType=129};b.addView(password);b.addView(Ui.button(this,"Permanently Delete Batch"){if(!check.isChecked||password.text.isBlank())Ui.toast(this,"Confirm and enter admin password")else Ui.toast(this,"Connect the secured delete-student-batch Edge Function before use")})}}
