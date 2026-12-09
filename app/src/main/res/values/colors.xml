@@ -1,1 +1,5 @@
-
+<resources>
+ <color name="navy">#102D4F</color><color name="navy_dark">#0A2039</color><color name="blue">#1D4D78</color>
+ <color name="surface">#FFFFFF</color><color name="background">#F2F5F9</color><color name="text_primary">#172536</color>
+ <color name="text_secondary">#657487</color><color name="border">#DCE4EC</color><color name="success">#16865B</color><color name="danger">#B42318</color>
+</resources>
